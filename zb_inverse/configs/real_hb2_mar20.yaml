@@ -1,4 +1,4 @@
-# Real data, fourth site: US-HB2, window V2 of lab notes finding 73 ay: recession of 7 - 22 Mar 2020. Water table
+# Real data, fourth site: US-HB2, window V2: recession of 7 - 22 Mar 2020. Water table
 # 0.26 -> 0.57 m, soil moisture 0.350 -> 0.104; 3.7 mm of rain on 11 Mar, 3.5 mm on 17 Mar. Test T_H1 (soil of V1).
 # Same set-up as configs/real_hb2_sep19.yaml; only the window differs.
 site:

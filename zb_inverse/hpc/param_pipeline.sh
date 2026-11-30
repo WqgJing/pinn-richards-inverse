@@ -88,7 +88,7 @@ for r in $(seq $START_ROUND $ROUNDS); do
   wait
   for k in $(seq 0 $((K - 1))); do ok $R/${TAG}_r${r}_m$k/model.pt; done
   prev_members=$(for k in $(seq 0 $((K - 1))); do echo -n "$R/${TAG}_r${r}_m$k "; done)
-  # far starts go through the wide members first (--coarse, lab notes findings 42 and 72q): the refined members are
+  # far starts go through the wide members first (--coarse): the refined members are
   # only accurate near their centre, and a far start can stop in a spurious minimum of theirs
   cpu_job ${TAG}_inv$r scripts/param_invert.py --members $prev_members --out $R/${TAG}_inv$r $ISET \
     --prev-center $R/${TAG}_inv$((r - 1))/local_center.npz --coarse $wide_members

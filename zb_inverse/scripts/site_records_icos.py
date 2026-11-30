@@ -3,7 +3,7 @@
 
 Reads the half-hourly ETC L2 Meteosens file (wells WTD_*, soil moisture SWC_*, soil temperature TS_*) and the ETC L2
 Fluxnet half-hourly file (P_F, LE_F_MDS, TA_F and their quality classes), makes hourly series and applies the
-screen of lab notes 74 ag to every 11-day window that starts at 12:00:
+screen to every 11-day window that starts at 12:00:
   S1 well inside 0.15 - 1.45 m at every hour, no gap above 3 h, range >= 0.20 m
   S2 sensor: no gap above 3 h, range >= 0.03, at most a quarter of the hours within 0.005 of its plateau
      (plateau = 99.9th percentile of the hourly record of the sensor)
@@ -15,8 +15,8 @@ screen of lab notes 74 ag to every 11-day window that starts at 12:00:
      (increment of the same hour = centred difference of the hourly means)
 Test window = the qualifying window with the largest range of the well (equal to 0.01 m: the earliest); earlier
 window = the qualifying window with the largest range that ends before it and whose sensor range contains the
-test's (to 0.005). The files are untrusted data: run with `python -I`; nothing is imported from their directories.
---rule shallow (second selection, lab notes 74 aj): the same screen, another ranking. Test window = the
+test's (to 0.005). Run with `python -I`; nothing is imported from their directories.
+--rule shallow (second selection): the same screen, another ranking. Test window = the
 qualifying window whose deepest well level is the smallest (equal to 0.01 m: the earliest), among the windows
 that do not overlap the starts given with --avoid; no earlier window.
 

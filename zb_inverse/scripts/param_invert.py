@@ -286,7 +286,7 @@ def main():
     np.savez(os.path.join(args.out, 'starts.npz'), t_days=t_h, zb=zbs, starts=np.array([r['start'] for r in results]),
              cost=np.array([r['cost'] for r in results]), coef=np.stack([r['c'] for r in results]))
     # next refinement: centre = estimate; covariance = (inflate x posterior sd)^2 + displacement since last centre
-    #   + floor (trust radius of the network, finding 37: a posterior-sized region excludes the truth when the
+    #   + floor (trust radius of the network: a posterior-sized region excludes the truth when the
     #   estimate still carries surrogate bias, and the refinement stalls)
     cov_local = args.inflate ** 2 * cov + local_cov_from_width(best['c'], sp, args.floor_width)
     if args.prev_center:

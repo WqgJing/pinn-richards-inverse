@@ -1,5 +1,5 @@
 # Real data, ICOS station SE-Nor (Norunda, Sweden), RAIN window chosen from the records alone by the rule of
-# lab notes 74 aj, SECOND selection at this station (the first: real_nor_oct23.yaml)
+# second selection at this station (the first: real_nor_oct23.yaml)
 # (the qualifying 11-day window in which the deepest level of the well is the smallest): 2019-12-06T12:00 + 11 d.
 # Well 0.15 - 0.41 m, sensor 0.18 - 0.212, rain 56 mm, soil temperature above 3.2 C.
 # Pair: well WTD_1_1_1 and the 0.05 m sensor SWC_2_1_1 of the profile next to it.

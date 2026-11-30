@@ -1,4 +1,4 @@
-# Real data, RAIN window: US-ONA, 27 Oct - 10 Nov 2021 (scripts/make_real.py; lab notes finding 73 bh).
+# Real data, RAIN window: US-ONA, 27 Oct - 10 Nov 2021 (scripts/make_real.py).
 # Dry since 13 Oct; two rain events inside the window, each followed by a recession:
 #   28 Oct 12:30-17:00   4.6 mm: water table 1.04 -> 0.85 m, sensor 12.0 -> 13.9 %
 #   5 Nov               25.2 mm: 10 mm until noon (water table 1.03 -> 0.76 m, sensor 10.9 -> 15.1 %), then 15 mm from

@@ -1,5 +1,5 @@
 # Real data, ICOS station BE-Dor (Dorinne, Belgium), RAIN window chosen from the records alone by the rule of
-# lab notes 74 aj, SECOND selection (the station was screened in the first and not run: fifth in the order)
+# second selection (the station was screened in the first and not run: fifth in the order)
 # (the qualifying 11-day window in which the deepest level of the well is the smallest): 2024-03-17T12:00 + 11 d.
 # Well 0.18 - 0.65 m, sensor 0.51 - 0.547, rain 14 mm, soil temperature above 4.9 C.
 # Pair: well WTD_2_1_1 and the 0.05 m sensor SWC_2_1_1 of the profile next to it.

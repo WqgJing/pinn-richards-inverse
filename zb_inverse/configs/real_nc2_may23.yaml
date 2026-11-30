@@ -1,5 +1,5 @@
 # Real data, third site: US-NC2 (AmeriFlux, loblolly pine plantation on drained organic soil, NC coastal plain;
-# harvested 2020, young regrowth in 2023), recession of 1 - 16 May 2023 (lab notes finding 73 aq).
+# harvested 2020, young regrowth in 2023), recession of 1 - 16 May 2023.
 # Water table 0.29 -> 0.73 m, soil moisture 0.495 -> 0.398; 3.6 mm of rain on 9 May, next rain 17 May.
 # Calibration window of the test of 1 Sep 2023 (configs/real_nc2_sep23a.yaml).
 # Same set-up as configs/real_pas_oct21.yaml (scripts/make_real.py); site, sensor and window differ.

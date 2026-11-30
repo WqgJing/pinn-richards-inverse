@@ -1,33 +1,17 @@
-# zb_inverse: water-table depth from surface flux and near-surface soil moisture
+# zb_inverse
 
-Inverse problem for the 1-D Richards equation with the water table as lower boundary (h = 0 at z = zb(t)):
-given the surface flux q_surf(t) and the soil moisture θ(t) of one near-surface sensor, estimate zb(t).
-The estimate comes from a physics-informed neural network. The finite-element solver is used only to make
-synthetic twins, to calibrate the soil on a window with a known water table, and to score results.
+Water table depth from the surface flux and one near-surface soil moisture sensor.
 
-## Method
+The water table is the lower boundary of the 1-D Richards equation (h = 0 at z = zb(t)), and zb(t) is a cubic B-spline with 5-day knots. The equation is solved in the coordinate ξ = z / zb(t). A small ensemble of networks learns the solution h(ξ, t) for any spline from the PDE residual and the surface flux condition alone, so the networks never see soil moisture data. The spline coefficients are then fitted to the sensor by Levenberg-Marquardt through the trained networks.
 
-- zb(t; c) = zb_min + softplus(cubic B-spline with coefficients c, 5-day knots); the equation is solved in the
-  Landau coordinate ξ = z / zb(t).
-- The network learns the solution operator c ↦ h(ξ, t; c) from the PDE residual and the surface-flux condition
-  alone. It never sees soil-moisture data, so there is no data-versus-physics weight.
-- The coefficients are fitted to θ at the sensor through an ensemble of 4 networks (Levenberg-Marquardt, exact
-  autograd sensitivities, several starts, far starts routed through the wide-prior networks first).
-- The networks are retrained around the current estimate and the inversion is repeated (`hpc/param_pipeline.sh`).
-- A forward PINN trained at the current estimate corrects the operator's value there (`hpc/dc_loop.sh`).
+The finite-element solver is used only to make synthetic cases, to calibrate the soil on a period with a known water table, and to check results.
 
-## Layout
+    src/zbinv/   model, physics, spline, training and inversion, site data reader
+    scripts/     entry points (param_train.py, param_invert.py, make_real.py, calibrate_soil.py) and plots
+    hpc/         SLURM scripts and drivers
+    configs/     synthetic cases, site windows and network settings
+    tests/       unit tests
 
-| path | content |
-|---|---|
-| `src/zbinv/` | model, physics, spline, parametric training and inversion, site-data reader |
-| `scripts/` | entry points: `param_train.py`, `param_invert.py`, `make_real.py`, `calibrate_soil.py`, scoring and figures |
-| `hpc/` | SLURM scripts and the drivers (every Python step runs as a batch job) |
-| `configs/` | YAML configurations of twins, site windows and networks |
-| `tests/` | unit tests (`hpc/run_tests.slurm`) |
+Sign convention: q_surf = E_soil + Q_s - P (m/s), positive upward. Transpiration is a sink in the root zone.
 
-Sign convention: q_surf = E_soil + Q_s − P (m/s), positive upward; transpiration is a root-zone sink.
-
-## Results
-
-Results on AmeriFlux sites will be reported in the corresponding paper.
+Results on AmeriFlux sites will be in the corresponding paper.

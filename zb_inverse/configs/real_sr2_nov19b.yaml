@@ -1,5 +1,5 @@
 # Real data, ICOS station IT-SR2 (San Rossore 2, Italy), RAIN window chosen from the records alone by the rule of
-# lab notes 74 aj, SECOND selection at this station (the first: real_sr2_nov19.yaml)
+# second selection at this station (the first: real_sr2_nov19.yaml)
 # (the qualifying 11-day window in which the deepest level of the well is the smallest): 2019-11-01T12:00 + 11 d.
 # Well 1.06 - 1.44 m, sensor 0.092 - 0.167, rain 131 mm, soil temperature above 13.6 C.
 # Pair: well WTD_3_1_1 and the 0.05 m sensor SWC_4_1_1 of the profile next to it.

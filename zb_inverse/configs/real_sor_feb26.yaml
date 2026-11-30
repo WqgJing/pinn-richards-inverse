@@ -1,5 +1,5 @@
 # Real data, ICOS station DK-Sor (Soroe, Denmark), RAIN window chosen from the records alone by the rule of
-# lab notes 74 aj, SECOND selection at this station (the first: real_sor_dec24.yaml)
+# second selection at this station (the first: real_sor_dec24.yaml)
 # (the qualifying 11-day window in which the deepest level of the well is the smallest): 2026-02-23T12:00 + 11 d.
 # Well 0.17 - 0.39 m, sensor 0.11 - 0.261, rain 11 mm, soil temperature above 1.6 C.
 # Pair: well WTD_18_1_1 and the 0.05 m sensor SWC_18_1_1 of the profile next to it.

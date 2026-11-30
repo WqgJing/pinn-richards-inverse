@@ -1,4 +1,4 @@
-# Verdicts of the known-answer test of the path term (plan: lab notes, "PLAN (00:49, 18 Nov)").
+# Verdicts of the known-answer test of the path term.
 # Input (jq -s): the by-day JSONs of the cases; inversions[0] = plain, [1] = with the term, [2] = second start with it.
 def cm: (. * 100000 | round) / 1000;
 def pooled: (map(. * .) | add / length) | sqrt;

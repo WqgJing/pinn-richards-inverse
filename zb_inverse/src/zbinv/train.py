@@ -106,7 +106,7 @@ def initial_coef(cfg, ds, spline):
         if kind == 'hydrostatic_flat':
             # constant at the median hydrostatic depth: the pointwise inversion ignores the lag of the surface
             # behind the WT, and its shape at the window end (no later data) survives the inverse as a
-            # +11 / -20 cm end-span error (recipe runs, finding 31); a flat start carries no such shape
+            # +11 / -20 cm end-span error (recipe runs); a flat start carries no such shape
             c = float(_inv_softplus_np(float(np.median(est)) - zmin))
             return np.full(spline.n_coef, c), est
         fit = ZbSplineNumpy.fit(spline, ds['t_obs'], est, zmin, ridge=1e-6)
@@ -488,7 +488,7 @@ class Trainer:
                   f"lambda {lam:.1e} zb_rmse {met['zb_rmse']:.4f}", flush=True)
             # stop_ratio < 1: keep stepping only while each step cuts the misfit by at least this factor, i.e. coarse
             # moves into the basin; the slow tail fits the half-trained network's forward error along the weakly
-            # identified (deep-WT) direction, which the joint stage then cannot undo (finding 33)
+            # identified (deep-WT) direction, which the joint stage then cannot undo
             if not accepted or cost1 > float(pc.get('stop_ratio', 0.9)) * cost0:
                 break
 

@@ -1,5 +1,5 @@
 # Real data, calibration window: US-ONA, recession of 17 Oct - 1 Nov 2022, the recession BEFORE the test window of
-# 26 Nov 2022 (scripts/make_real.py; lab notes finding 73). Rain on 12-14 Oct (19 mm) lifts the water table to
+# 26 Nov 2022 (scripts/make_real.py). Rain on 12-14 Oct (19 mm) lifts the water table to
 # 0.34 m; it then falls to 0.89 m with no rain until 2 Nov. Soil moisture at the sensor 0.351 -> 0.142, which
 # contains the range of the test window (0.348 -> 0.147).
 # LE is missing on 17-18 Oct and half of 19 Oct (filled with the mean diurnal cycle, as everywhere).

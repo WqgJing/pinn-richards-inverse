@@ -1,5 +1,5 @@
-# Real data, CYCLE window (drying, re-wetting, drying): US-PAS, 29 Jul - 7 Aug 2021 (scripts/make_real.py;
-# lab notes findings 73 bl, 73 bm). Calibration window of the cycle tests of 7 Aug and 25 Aug 2021.
+# Real data, CYCLE window (drying, re-wetting, drying): US-PAS, 29 Jul - 7 Aug 2021 (scripts/make_real.py).
+# Calibration window of the cycle tests of 7 Aug and 25 Aug 2021.
 # Rain in true time (record stamped 23.5 h late, checked event by event against the well, 28 Jul - 30 Aug):
 #   no half-hour above 0.3 mm from 28 Jul 12:00 to 3 Aug 07:30: water table down to 0.91 m, sensor to 18.0 %
 #   3 Aug 07:30 - 17:30   12 mm in two spells: water table 0.91 -> 0.50 m, sensor 18.0 -> 21.1 %
@@ -15,7 +15,7 @@ site:
   name: US-PAS
   amf_csv: /path/to/project/fem_validation/uploaded_data/AMF_US-PAS_BASE-BADM_2-5/AMF_US-PAS_BASE_HH_2-5.csv
   columns: {le: LE, p: P_RAIN_1_1_1, wtd: WTD_1_1_1, swc: SWC_1_1_1}
-  p_shift_hours: -23.5        # rain record stamped 23.5 h late at this site, Aug-Dec 2021 (lab notes finding 68 d)
+  p_shift_hours: -23.5        # rain record stamped 23.5 h late at this site, Aug-Dec 2021
   gldas_csv: /path/to/project/pinn/zb_inverse/data/gldas_G02101_2015_2024.csv
 
 forcing:

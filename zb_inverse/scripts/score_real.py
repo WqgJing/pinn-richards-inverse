@@ -35,7 +35,7 @@ def main():
     ap.add_argument('--referee', nargs='*', default=[], help='directories of fem_referee.py results (one per start)')
     ap.add_argument('--sigma', type=float, default=0.005, help='sigma_theta of the inversion')
     ap.add_argument('--sigma-hind', type=float, default=None,
-                    help='expected error of the soil transfer (m), from the hindcast of lab notes finding 73 u: '
+                    help='expected error of the soil transfer (m), from the hindcast: '
                          'adds the uncertainty block and the limits of the estimate to the figure')
     ap.add_argument('--out', required=True, help='path stem of the outputs (.json, .png)')
     args = ap.parse_args()

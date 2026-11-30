@@ -1,5 +1,5 @@
 # Real data, calibration window: US-ONA, recession of 25 Sep - 4 Oct 2021, the recession BEFORE the test window of
-# 15 Nov 2021 (scripts/make_real.py; lab notes finding 73). The water table is at 0.12 m on 25 Sep 00:00 and falls
+# 15 Nov 2021 (scripts/make_real.py). The water table is at 0.12 m on 25 Sep 00:00 and falls
 # to 0.83 m by 4 Oct (7 cm/d, twice the rate of the other recessions); no rain until 5 Oct 21:30, LE complete.
 # Soil moisture at the sensor 0.378 -> 0.220: a soil from this window is valid for readings above 0.22 only.
 # Same set-up as configs/real_ona_nov21.yaml; only the window differs.

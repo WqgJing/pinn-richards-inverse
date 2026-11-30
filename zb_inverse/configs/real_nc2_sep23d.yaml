@@ -1,5 +1,5 @@
-# Real data, CYCLE window (drying, re-wetting, drying): US-NC2, 18 - 30 Sep 2023 (scripts/make_real.py;
-# lab notes finding 73 bq). Water table 0.68 -> 0.78 m; 170 mm in 22 h from 22 Sep 10:30 (up to 16 mm per half
+# Real data, CYCLE window (drying, re-wetting, drying): US-NC2, 18 - 30 Sep 2023 (scripts/make_real.py).
+# Water table 0.68 -> 0.78 m; 170 mm in 22 h from 22 Sep 10:30 (up to 16 mm per half
 # hour) lift it to 0.107 m; recession to 0.40 m. Sensor 39.4 -> 37.7 -> 55.7 -> 45.9 %. Known before any run: the
 # well is shallower than 0.20 m for about 2 days and the sensor is on its plateau (55.5 %) for about 1 day.
 # Rain and the rise of the well coincide (no shift).

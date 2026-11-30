@@ -2,7 +2,7 @@
 
 Why: in the joint PINN one network both solves the PDE and fits the noisy theta data, so any slack in the soft
 physics penalty is spent on absorbing noise or bending weakly identified zb directions; every weighting only
-moves that error around (lab notes findings 17-33). Here the roles are separated:
+moves that error around. Here the roles are separated:
 
 1. Physics-only training. The network learns the solution OPERATOR of this window's Richards problem,
        c -> h~(xi, t; c) = (1 + xi) [ -zb~(t; c) + s(t) N(xi, t, phi(t; c)) ],

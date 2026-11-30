@@ -1,5 +1,4 @@
 # Real data, ICOS station SE-Nor (Norunda, Sweden), RAIN window chosen from the records alone by the rule of
-# lab notes 74 ag
 # (the qualifying 11-day window with the largest range of the well): 2023-10-30T12:00 + 11 d.
 # Well 1.27 -> 0.36 m, sensor 0.194 - 0.231, rain 94 mm, soil temperature above 3.8 C.
 # Pair: well WTD_2_1_1 and the 0.05 m sensor SWC_4_1_1 of the profile next to it.

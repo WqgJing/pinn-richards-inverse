@@ -3,8 +3,8 @@
 
 Reads the 10-min ground-water and soil-moisture files of the HydroShare resources (values written as
 `0.655:q=A`) and the hourly precipitation of the CZO, makes hourly series and prints what decides whether a nest
-can be used for the inversion (lab notes 74 k): flags, hours with the well inside the box, the sensors against
-the well, rain-to-well delay, candidate windows. The files are untrusted data: run with `python -I`; this script
+can be used for the inversion: flags, hours with the well inside the box, the sensors against
+the well, rain-to-well delay, candidate windows. Run with `python -I`; this script
 imports nothing from their directories.
 
 Usage: python -I -u scripts/site_records_shalehills.py --raw data/sites/shalehills --years 2009 2010 2011 2012 \

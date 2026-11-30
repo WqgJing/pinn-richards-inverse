@@ -1,5 +1,5 @@
-# Real data, CYCLE window (drying, re-wetting, drying): US-NC2, 10 - 21 Sep 2023 (scripts/make_real.py;
-# lab notes finding 73 bq). Water table 0.54 -> 0.645 m; three showers of 5 - 8 mm (12 Sep 16:00, 13 Sep 01:00,
+# Real data, CYCLE window (drying, re-wetting, drying): US-NC2, 10 - 21 Sep 2023 (scripts/make_real.py).
+# Water table 0.54 -> 0.645 m; three showers of 5 - 8 mm (12 Sep 16:00, 13 Sep 01:00,
 # 13 Sep 14:00) lift it to 0.47 m; recession to 0.78 m. Sensor 40.6 -> 39.5 -> 41.2 -> 38.0 %. The water table stays
 # inside 0.20 - 1.50 m and the sensor below its plateau (55.5 %). Rain and the rise of the well coincide (no shift).
 # Same set-up as configs/real_nc2_sep23b.yaml except for what rain needs (as configs/real_pas_jul21.yaml):

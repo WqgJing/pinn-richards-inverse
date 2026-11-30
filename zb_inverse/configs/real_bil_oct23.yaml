@@ -1,5 +1,4 @@
 # Real data, ICOS station FR-Bil (Bilos, France), RAIN window chosen from the records alone by the rule of
-# lab notes 74 ag
 # (the qualifying 11-day window with the largest range of the well): 2023-10-29T12:00 + 11 d.
 # Well 1.37 -> 0.35 m, sensor 0.136 - 0.247, rain 191 mm, soil temperature above 9 C.
 # Pair: well WTD_1_1_1 and the 0.05 m sensor SWC_1_1_1 of the profile next to it.

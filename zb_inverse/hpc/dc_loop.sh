@@ -15,7 +15,7 @@ TAG=$1; OPS=$2; CEN=$3; IT0=$4; ITMAX=$5; TSET=$6; ISET=$7
 STOP=${STOP:-0.2}; KF=${KF:-2}; FJ=${FJ:-0}; SEC=${SEC:-0}; PREV=${PREV:-}; COARSE=${COARSE:-}; NTAN=${NTAN:-4096}; GT=${GT:-04:00:00}
 # WARM=1: member k of round it starts from member k of round it-1 (the path moved little, so training continues);
 # INIT="<model.pt of member 0> <model.pt of member 1> ...": the same for the first round (from an earlier loop)
-# a continued member starts at the lower learning rate WLR (lr 1e-3 from a trained state blows the loss up, finding 39)
+# a continued member starts at the lower learning rate WLR (lr 1e-3 from a trained state blows the loss up)
 WARM=${WARM:-0}; INIT=(${INIT:-}); WLR=${WLR:-2.0e-4}
 SEED0=${SEED0:-0}   # added to the seeds of the forward PINNs (as hpc/param_pipeline.sh; default: seeds as before)
 R=$PWD/runs; C=configs/p1_param_synth_v3.yaml

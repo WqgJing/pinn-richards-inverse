@@ -1,27 +1,24 @@
-# PINN for the Richards Equation (inverse)
+# pinn-richards-inverse
 
-Recovers water table depth z_b(t) from surface soil moisture and surface flux.
-A network predicts pressure head h(z, t), and z_b(t) is a spline learned jointly
-with it. The loss combines the 1D Richards equation residual (van Genuchten
-soil), a flux boundary at the surface, h = 0 at the water table, and a misfit to
-observed surface moisture.
+A physics-informed neural network (PINN) that estimates the depth of a shallow water table, z_b(t), from surface soil moisture and the surface water flux.
 
-Tested on AmeriFlux US-PAS (Apr-Nov 2021): surface theta r = 0.97, z_b r = 0.91.
+The network predicts pressure head h(z, t) in the 1-D Richards equation with van Genuchten soil, and z_b(t) is a spline trained together with it. The loss combines the PDE residual, the flux condition at the surface, h = 0 at the water table, and the misfit to observed surface moisture.
 
-## Layout
+`zb_inverse/` holds a newer version of the method; see its README.
 
-    src/        model, training loop, config loader, plotting
-    configs/    run configs (inverse_US-PAS_2021_BEST.yaml is the reference)
-    hpc/        SLURM scripts
-    examples/   synthetic test case
-
-## Running
+## Usage
 
     pip install -r requirements.txt
     python -m src.run_solver_inverse --config configs/inverse_US-PAS_2021_BEST.yaml
 
-On the cluster (from `hpc/`): `sbatch run_inverse_US-PAS.slurm configs/<name>.yaml`.
-`--synthetic` runs on synthetic data for testing.
+Add `--synthetic` to run on a synthetic case. On a SLURM cluster, from `hpc/`: `sbatch run_inverse_US-PAS.slurm configs/<name>.yaml`.
 
-Input is one NPZ per site (`data/`, not tracked) with `times`, `qsurf` (m/s,
-positive upward), `smap_sm`, and optionally `zb` for evaluation.
+Input is one NPZ file per site with `times`, `qsurf` (m/s, positive upward), `smap_sm`, and optionally `zb` for scoring. Site data are not included.
+
+## Layout
+
+    src/          model, training loop, config loader, plots
+    configs/      run configurations
+    hpc/          SLURM scripts
+    examples/     synthetic test case
+    zb_inverse/   newer method

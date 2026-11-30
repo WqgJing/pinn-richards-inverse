@@ -1,5 +1,5 @@
 # Real data, fourth site: US-HB2 (AmeriFlux, Hobcaw Barony SC, mature longleaf pine on sand), window V1 of
-# lab notes finding 73 ay: recession of 7 - 27 Sep 2019 after hurricane Dorian. Water table 0.25 -> 0.82 m,
+# recession of 7 - 27 Sep 2019 after hurricane Dorian. Water table 0.25 -> 0.82 m,
 # soil moisture 0.360 -> 0.055; 1.9 mm of rain on 13 Sep.
 # Calibration window of the tests T_H1, T_H2 and T_H6. Same set-up as configs/real_nc2_may23.yaml
 # (scripts/make_real.py); site, sensor and window differ.

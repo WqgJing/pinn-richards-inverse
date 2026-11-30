@@ -1,4 +1,4 @@
-"""zb_init 'hydrostatic_flat' and sigma_pde 'morozov' (added 2026-11-10, finding 32)."""
+"""zb_init 'hydrostatic_flat' and sigma_pde 'morozov' (added 2026-11-10)."""
 import os
 import sys
 import tempfile

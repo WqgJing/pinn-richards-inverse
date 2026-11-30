@@ -1,4 +1,4 @@
-# Real data, third site: US-NC2, recession of 1 - 7 Sep 2023 (lab notes finding 73 aq), after 84 mm of rain on
+# Real data, third site: US-NC2, recession of 1 - 7 Sep 2023, after 84 mm of rain on
 # a water table at 1.25 m. Water table 0.22 -> 0.53 m, soil moisture 0.499 -> 0.404; no rain until 8 Sep.
 # Test window for the soil of May 2023; calibration window of the test of 27 Sep 2023.
 # Same set-up as configs/real_nc2_may23.yaml; only the window differs.

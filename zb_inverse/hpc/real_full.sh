@@ -1,5 +1,5 @@
 #!/bin/bash
-# The adopted method on one site data set from start to end (lab notes findings 72-73), one driver on the login node
+# The adopted method on one site data set from start to end, one driver on the login node
 # (bash + sbatch only): hpc/param_pipeline.sh (wide stage, 4 members -> inversion -> 4 refinement rounds, far starts
 # through the wide members), then hpc/dc_loop.sh (value correction with forward PINNs at the estimate, up to 4
 # iterations). Flags as in the runs rf22 / rf21b and their loops rf22dc / rf21bdc.
